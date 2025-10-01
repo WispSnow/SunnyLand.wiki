@@ -19,7 +19,7 @@ Welcome to the SunnyLand wiki!
 
 ## 环境配置
 请根据你自己的平台（Linux、MacOS、Windows）参考各自的配置方法。
-<img src="https://theorhythm.top/gamedev/SL/环境配置表.png" />
+<img src="https://theorhythm.top/gamedev/SL/环境配置表.webp" />
 其中C++编译器、VS Code、CMake、SDL3、glm的安装方法及相关配置已经在上一期教程中说明，请参见 [Github仓库](https://github.com/WispSnow/GhostEscape) 或 视频演示 [环境安装](https://www.bilibili.com/video/BV1J2RpYGEmj/)
 
 此处补充 `nlohmann_json`、`spdlog` 安装方法（请确保其它组件成功安装后再安装）：
