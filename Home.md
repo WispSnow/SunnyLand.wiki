@@ -6,7 +6,7 @@ Welcome to the SunnyLand wiki!
 ([C++游戏开发之旅](https://pan.baidu.com/s/1xGGgZbhE6WuSPzlKuTmdMw?pwd=wd9g) 第三期)
 
 ## 项目简介
-此项目为教学演示用途，配套教程：[视频](https://www.bilibili.com/video/BV1u7NizLEBa/)
+此项目为教学演示用途，配套教程：[视频](https://www.bilibili.com/video/BV1u7NizLEBa/), [文字](https://cppgamedev.top/courses/layer-sunny-land)
 
 >因网络时常不稳定，环境安装包及代码均可从 [百度网盘](https://pan.baidu.com/s/1pmz0GCXpDr2d79ieTXkt5g?pwd=23n8) 中下载（代码版本可能落后于Github仓库）。如果使用`Library.rar`，则只需要配置环境变量即可，但是只支持64位系统与MSVS编译器（建议优先尝试手动编译，兼容性最好）。
 
